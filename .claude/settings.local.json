@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(curl -s http://localhost:3001/api/health)",
+      "Bash(pip install:*)",
+      "Bash(python deepseek_api_test.py)",
+      "Bash(python deepseek_api_inspection.py)",
+      "Bash(chcp 65001:*)",
+      "Bash(python test_deepseek_simple.py)",
+      "Bash(python test_api.py)",
+      "Bash(ls:*)",
+      "Bash(pkill -f \"tsx watch\")",
+      "Bash(lsof -ti:3001)",
+      "Bash(xargs kill:*)",
+      "Bash(netstat -ano)",
+      "Bash(taskkill /F /PID 46660)",
+      "Bash(awk '{print $5}')",
+      "Bash(taskkill /F /IM node.exe)",
+      "Bash(curl -s http://localhost:3004/api/health)",
+      "Bash(curl -s http://localhost:3007/api/health)",
+      "Bash(findstr :3007)",
+      "Bash(tasklist:*)",
+      "Bash(curl -s http://localhost:3007/health)",
+      "Bash(curl -s http://localhost:3007)",
+      "Bash(curl -s http://localhost:3005/api/health)",
+      "Bash(curl:*)",
+      "Bash(taskkill:*)",
+      "Bash(tskill 34432)",
+      "Bash(powershell -Command \"Stop-Process -Id 34432 -Force\")",
+      "Bash(findstr \":3005\\\\|:3008\")",
+      "Bash(findstr \"LISTENING\")",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
